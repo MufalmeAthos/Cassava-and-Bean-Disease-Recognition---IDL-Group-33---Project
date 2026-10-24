@@ -1,0 +1,5 @@
+class,images,instances,precision,recall,mAP50,mAP50_95
+All classes,883,1561,0.7517,0.6795,0.7271,0.4924
+Cassava Brown Streak Disease,269,309,0.838,0.744,0.8,0.5068
+Cassava Healthy,112,136,0.708,0.654,0.678,0.4853
+Cassava Mosaic Disease,502,1116,0.709,0.64,0.703,0.4852
